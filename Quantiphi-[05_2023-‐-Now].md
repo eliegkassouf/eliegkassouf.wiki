@@ -7,6 +7,6 @@ In this role, I collaborate closely with PatientPattern's CTO, Brett Kellgren, a
 Recent Achievements:
 - Successfully condensed a decade's worth of Python code, amounting to 5 million lines, into a streamlined and efficient 100,000 lines, all within a span of one week. This task demanded continuous attention and dedication, as it was not feasible to pause and resume without a significant recalibration of focus.
 
-Spearheaded the development of innovative interactive Nutritional Generative AI demonstrations, utilizing Angular V17+ with Server-Side Rendering (SSR), which directly resulted in the successful acquisition of a new client.
+- Spearheaded the development of innovative interactive Nutritional Generative AI demonstrations, utilizing Angular V17+ with Server-Side Rendering (SSR), which directly resulted in the successful acquisition of a new client.
 
-Engineered a comprehensive validation protocol for the integrity assurance of over 1TB of data, pre and post a large-scale database migration, employing advanced Python methodologies.
+- Engineered a comprehensive validation protocol for the integrity assurance of over 1TB of data, pre and post a large-scale database migration, employing advanced Python methodologies.
